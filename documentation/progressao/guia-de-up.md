@@ -4,10 +4,18 @@ Evoluir seus Digimon nos mapas certos acelera drasticamente sua progressão. Est
 
 ![Guia de Up de Nível](../assets/guia-up-nivel.jpg)
 
-> **Pré-requisitos e Regras Gerais de Rotas:**
-> - **Servidor Padrão (Asuka vs. Amaterasu):** Todos os mapas que **não** possuem indicação entre parênteses ficam no servidor **Asuka**. Os mapas marcados com **(Amaterasu)** ficam no servidor Amaterasu e têm altíssima eficiência de experiência.
-> - **Acesso Pós-Jogo (*End Game*):** Mapas do **Deserto Mobius**, **Lago do Oásis** e **Pirâmide** exigem ter concluído a história principal (**36/36 missões**), pois abrigam inimigos de nível muito elevado.
-> - **Mudança no Pós-Jogo:** Ao finalizar as `36/36` missões da história, certas áreas como o *Central Park (Amaterasu)* deixam de ficar acessíveis da mesma forma — priorize as Catacumbas para níveis intermediários ou avance para os mapas de Pós-Jogo conforme o nível da sua equipe.
+{% hint style="info" %}
+**Regras Gerais de Rotas (Asuka vs. Amaterasu):**
+- Todos os mapas que **não** possuem indicação entre parênteses ficam no servidor **Asuka**.
+- Os mapas marcados com **(Amaterasu)** ficam no servidor Amaterasu e têm altíssima eficiência de experiência.
+- A tabela vale tanto para treino **Solo** quanto em **Party** *(grupo)*.
+{% endhint %}
+
+{% hint style="warning" %}
+**Atenção à Virada do Pós-Jogo (36/36 Missões):**
+- Mapas avançados como **Deserto Mobius**, **Lago do Oásis** e **Pirâmide** exigem ter concluído as **36/36 missões** da campanha principal.
+- Ao finalizar as `36/36` missões, o acesso a certas áreas como o *Central Park (Amaterasu)* muda — utilize as Catacumbas para níveis intermediários ou avance para os mapas de Pós-Jogo conforme o nível da sua equipe.
+{% endhint %}
 
 ---
 
@@ -31,25 +39,35 @@ Evoluir seus Digimon nos mapas certos acelera drasticamente sua progressão. Est
 ## Como Liberar os Locais Especiais
 
 ### 1. Como conseguir a Vara de Pescar *(Lago de Divermon & Lago do Oásis)*
-> **Pré-requisito:** Ter obtido primeiro a **Mochila de Cartas** (*Card Satchel*), localizada **ao lado do clube El Dorado** na Cidade de Asuka.
+
+{% hint style="info" %}
+**Pré-requisito:** Obter primeiro a **Mochila de Cartas** (*Card Satchel*), localizada **ao lado do clube El Dorado** na Cidade de Asuka.
+{% endhint %}
 
 1. Pegue a **Mochila de Cartas** ao lado do [El Dorado](el-dorado.md) na Cidade de Asuka.
 2. Viaje até a **Praia da Concha (*Shell Beach*)** e fale com o **velhinho** para concluir a missão e receber a **Vara de Pescar**.
 
 ### 2. Como localizar as Catacumbas *(Lv. 30 – 45)*
-> **Pré-requisito:** Avançar na história principal até o evento em que você enfrenta/perde para o **Zanbamon** e consegue expulsá-lo da floresta.
 
-- Pressione **`M`** para abrir o mapa regional de **Asuka** e visualizar o caminho direto até as Catacumbas.
+{% hint style="info" %}
+**Pré-requisito:** Avançar na história principal até o evento em que você enfrenta/perde para o **Zanbamon** e consegue expulsá-lo da floresta. Depois, pressione **`M`** para abrir o mapa de Asuka e ver a rota.
+{% endhint %}
 
 ### 3. Como chegar ao Lago do Oásis sem travar o GPS *(Lv. 75 – 81)*
-> **Pré-requisito:** Estar no **Pós-Jogo (`36/36` missões concluídas)** e já estar em um mapa próximo de Asuka (se você ligar o GPS de muito longe, aparecerá *"Não consigo chegar nesse local"*).
 
-1. Viaje primeiro até a **Torre Miragem (*Mirage Tower*)** em **Asuka**.
-2. De lá, aperte **`Q`**, vá em **"Procurar"** (`P`), digite **`Gatomon`** e selecione a opção localizada em **`Mobius Desert`**.
+{% hint style="warning" %}
+**Evite o erro de distância do GPS:** Se você ativar o rastreador de muito longe, o sistema avisará *"Não consigo chegar nesse local"*. Viaje primeiro para a **Torre Miragem (*Mirage Tower*)** em Asuka antes de ligar o GPS!
+{% endhint %}
+
+1. No Pós-Jogo (`36/36`), vá até a **Torre Miragem (*Mirage Tower*)** em **Asuka**.
+2. Aperte **`Q`**, vá em **"Procurar"** (`P`), digite **`Gatomon`** e selecione a opção localizada em **`Mobius Desert`**.
 3. Siga a trilha do GPS até o oásis e utilize sua **Vara de Pescar** até acumular **60 Ankhs (Cruzes)**.
 
 ### 4. Como entrar Dentro da Pirâmide *(Lv. 84 – 97)*
-> **Pré-requisito:** Possuir **60 Ankhs** no seu inventário (obtidos no Lago do Oásis) e realizar a missão de acesso com o **DRI Agent Yuji** no Deserto Mobius.
+
+{% hint style="info" %}
+**Pré-requisito:** Possuir **60 Ankhs** no seu inventário (obtidos no Lago do Oásis) e concluir a missão de acesso com o **DRI Agent Yuji** no Deserto Mobius.
+{% endhint %}
 
 ---
 

@@ -1,32 +1,49 @@
-# Bem-vindo à Wiki Oficial do DW3 Online
+# 🖥️ Terminal Central — DW3 Online Wiki
 
-Boas-vindas, Tamer! Esta é a enciclopédia oficial do **Digimon World 3 Online (DW3 Online)** — a adaptação *MMO* *(jogo online para múltiplos jogadores)* do clássico de PlayStation 1.
+<figure><img src="assets/logo-dw3-wiki.png" alt="Logo Oficial DW3 Online Wiki" width="160"><figcaption><p>MAGI SYSTEM // CENTRAL MATRIX — DIGIMON WORLD 3 ONLINE</p></figcaption></figure>
 
-Aqui você encontra todos os guias oficiais, tabelas de rotas, sistemas de equipamentos e dicas validadas pela equipe e pela comunidade para evoluir do nível 1 até o conteúdo avançado de pós-jogo (*End Game*).
+![Servidor: Asuka & Amaterasu](https://img.shields.io/badge/Servidor-Asuka_%26_Amaterasu-00B4D8?style=for-the-badge&labelColor=0A1128) ![Versão: DW3 Online](https://img.shields.io/badge/Vers%C3%A3o-DW3_Online-F59E0B?style=for-the-badge&labelColor=0A1128) ![Plataforma: PC / PS1](https://img.shields.io/badge/Plataforma-PC_%2F_PS1-0077B6?style=for-the-badge&labelColor=0A1128)
 
-> **Primeiros Passos Recomendados:**
-> - **Novo no servidor?** Comece vinculando sua conta em [Vinculação com o Discord & Cargos](sistemas/vincular-discord.md) e aprenda a usar o rastreador em [GPS, Mapa & Laboratório Digimon](sistemas/gps-e-navegacao.md).
-> - **Quer subir de nível rápido?** Siga a rota passo a passo do [Guia de Level Up (Lv. 1 ao 108)](progressao/guia-de-up.md).
-> - **Vai refinar um equipamento pela primeira vez?** Leia **obrigatoriamente** o alerta em [Sistema de Refino (+1 ao +10)](equipamentos/sistema-de-refino.md) antes de gastar qualquer Fragmento de Núcleo!
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+║  [ MEMORY CARD SLOT 1 ]  >>  BLOCO 01/15 : DW3_ONLINE_WIKI.SAV       ║
+║  STATUS DE CONEXÃO       >>  SERVIDORES ASUKA & AMATERASU [ONLINE]   ║
+║  PROTOCOLO DO TAMER      >>  ACESSO LIBERADO À BASE DE DADOS D.R.I.  ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+Boas-vindas ao **Terminal Oficial da Wiki do DW3 Online**! Aqui estão reunidos todos os dados de campo da adaptação *MMO* *(jogo online para múltiplos jogadores)* de **Digimon World 3** — desde os primeiros passos na Cidade de Asuka até os labirintos subterrâneos de Amaterasu e o pós-jogo no Deserto Mobius.
+
+{% hint style="info" %}
+**Novo no Mundo Digital?**
+Comece sincronizando sua conta em [Vinculação com o Discord & Cargos](sistemas/vincular-discord.md), aprenda os atalhos do rastreador em [GPS, Mapa & Laboratório Digimon](sistemas/gps-e-navegacao.md) e siga a rota acelerada do [Guia de Level Up (Lv. 1 ao 108)](progressao/guia-de-up.md).
+{% endhint %}
+
+{% hint style="danger" %}
+**Alerta de Ouro antes de Refinar Equipamentos:**
+Antes de gastar qualquer núcleo de melhoria, leia obrigatoriamente [Sistema de Refino (+1 ao +10)](equipamentos/sistema-de-refino.md). Usar *Fragmento de Núcleo* em vez de *Núcleo Digital* reduz permanentemente o teto máximo daquela peça!
+{% endhint %}
 
 ---
 
-## Navegação Rápida da Wiki
+## 🛰️ Painel de Acesso Rápido (Módulos do Terminal)
 
-Explore os conteúdos organizados nos quatro pilares do servidor:
-
-| Categoria | O que Você Vai Encontrar | Páginas Principais |
+| Módulo do Sistema | Dados Disponíveis no Terminal | Acessos Diretos |
 | :--- | :--- | :--- |
-| **Iniciantes & Sistemas** | Comandos de conta, cargos automáticos, uso do GPS subterrâneo e troca de equipe no Laboratório. | • [Vinculação com o Discord & Cargos](sistemas/vincular-discord.md)<br>• [GPS, Mapa & Laboratório Digimon](sistemas/gps-e-navegacao.md) |
-| **Parceiros & Digievoluções** | Como recrutar os 8 parceiros clássicos (antes e depois de zerar) e comparativo completo de status das evoluções F2P e P2W. | • [Como Obter Novos Parceiros (DRI & Circuito)](parceiros/como-obter-parceiros.md)<br>• [Ranking Global de Digievoluções](parceiros/ranking-digievolucoes.md) |
-| **Equipamentos & Itens** | Funcionamento do refino até +10, rotas no subsolo de Amaterasu para Armas Épicas e limite de Chips por atributo. | • [Sistema de Refino (+1 ao +10)](equipamentos/sistema-de-refino.md)<br>• [Armas Épicas (Lendárias)](equipamentos/armas-epicas.md)<br>• [Chips de Atributos](equipamentos/chips-de-atributos.md) |
-| **Progressão & Chefes** | Melhores mapas de caça do Lv. 1 ao 108, passe permanente do clube El Dorado e agenda das Mini Raids às 20h. | • [Guia de Level Up (Lv. 1 ao 108)](progressao/guia-de-up.md)<br>• [Clube El Dorado (ID Permanente)](progressao/el-dorado.md)<br>• [Mini Raids Semanais](progressao/mini-raids.md) |
+| **🛰️ Iniciantes & Sistemas** | Comandos `/vincular` e `/discord`, cargos automáticos, atalhos do **GPS** (`Q` + `P`) no Circuito e troca de equipe no Laboratório. | • [Vinculação com o Discord & Cargos](sistemas/vincular-discord.md)<br>• [GPS, Mapa & Laboratório Digimon](sistemas/gps-e-navegacao.md) |
+| **🧬 Parceiros & Digievoluções** | Recrutamento dos **8 parceiros clássicos** (Agentes DRI vs. Circuito Subterrâneo) e tabela completa de atributos **F2P & P2W** no Nv. 70. | • [Como Obter Novos Parceiros (DRI & Circuito)](parceiros/como-obter-parceiros.md)<br>• [Ranking Global de Digievoluções](parceiros/ranking-digievolucoes.md) |
+| **⚔️ Equipamentos & Itens** | Tabelas do **Refino +1 ao +10**, rotas sem GPS para as **5 Armas Épicas** em Amaterasu e funcionamento fixo dos **Chips**. | • [Sistema de Refino (+1 ao +10)](equipamentos/sistema-de-refino.md)<br>• [Armas Épicas (Lendárias)](equipamentos/armas-epicas.md)<br>• [Chips de Atributos](equipamentos/chips-de-atributos.md) |
+| **🏆 Progressão & Chefes** | Melhores mapas de caça (**Lv. 1 ao 108**), credencial vitalícia do **El Dorado** e agenda das **Mini Raids** às 20h (Brasília). | • [Guia de Level Up (Lv. 1 ao 108)](progressao/guia-de-up.md)<br>• [Clube El Dorado (ID Permanente)](progressao/el-dorado.md)<br>• [Mini Raids Semanais](progressao/mini-raids.md) |
 
 ---
 
-## Resumo de Ouro para Novos Tamers
+## 💾 Marcos de Progressão do Tamer (Save Checkpoints)
 
-1. **A história principal tem 36 missões (`36/36`):** Ao derrotar o verdadeiro líder da Cidade Byakko, você entra no **Pós-Jogo**. A partir desse marco, os agentes DRI saem de Asuka e os parceiros restantes passam a ser obtidos diretamente no **Circuito Subterrâneo**.
-2. **Três Digimon Nv. 15+ e Nv. 30+ na equipe ativa:** Ter os 3 espaços da equipe no **Nível 15+** libera os pedidos dos pesquisadores DRI; no **Nível 30+**, libera sua entrada no [Clube El Dorado](progressao/el-dorado.md) e nas [Mini Raids Semanais](progressao/mini-raids.md).
-3. **Chips sem sorte (*RNG*) e limite individual:** Cada Digimon aceita até **20 Chips de cada um dos 5 atributos** (`HP`, `DS`, `Power`, `Armor`, `Speed`) com ganho fixo, em qualquer nível.
-4. **Cuidado com o Refino:** Para atingir o máximo de **+5,0%** em um equipamento `+10`, utilize exclusivamente **Núcleos Digitais** desde o `+1`.
+<figure><img src="assets/ps1-memory-card-icon.png" alt="Ícone Memory Card PS1 DW3" width="64"><figcaption><p>Ícone oficial estilo Memory Card PS1</p></figcaption></figure>
+
+| Marco na Jornada | Requisito Chave | O que Desbloqueia no Servidor |
+| :--- | :--- | :--- |
+| **⚡ Equipe Nv. 15+** | Os **3 Digimon da equipe ativa** no nível 15 ou superior | Libera as missões dos **Pesquisadores DRI** em Asuka (chefes Nv. 45). |
+| **🎖️ Equipe Nv. 30+** | Os **3 Digimon da equipe ativa** no nível 30 ou superior | Libera a **ID permanente do El Dorado** e a entrada nas **Mini Raids Semanais**. |
+| **🏛️ Campanha 36/36** | Derrotar o verdadeiro líder da **Cidade Byakko** | Abre o **Pós-Jogo**: parceiros migram para o **Circuito**, ordem livre nas Armas Épicas e acesso ao **Deserto Mobius / Pirâmide**. |
+| **🧪 Chips (Até 100/Digimon)** | Qualquer nível (consulte drops na *Digidex*) | Permite aplicar até **20 Chips de cada um dos 5 atributos** (`HP`, `DS`, `Power`, `Armor`, `Speed`) sem depender de sorte. |

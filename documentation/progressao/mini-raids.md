@@ -4,11 +4,17 @@ As **Mini Raids** são eventos diários em dias úteis nos quais todo o servidor
 
 ![Informações sobre as Mini Raids Semanais](../assets/mini-raids-semanais.jpg)
 
-> **Pré-requisitos e Regras de Participação:**
-> - **Nível Mínimo:** Nível **30** para entrar e participar da Mini Raid.
-> - **Agenda:** De **Segunda a Sexta-feira**, sempre às **20:00 (horário de Brasília)**.
-> - **Aviso Antecipado (17:00):** O cronômetro dentro do jogo (*ingame*) e o aviso com a localização exata no canal `#raides` do Discord oficial aparecem **3 horas antes**, às **17:00 (Brasília)**.
-> - **Meta de Dano (*Cap* de Drop):** Atualmente, causar **1.000.000 (1 milhão) de dano** já atinge o teto (*cap*) necessário para garantir os materiais de refino. **Não é obrigatório derrotar o chefe** — basta comparecer e atingir a meta de dano para receber os prêmios!
+{% hint style="info" %}
+**Pré-requisitos e Agenda Semanal:**
+- **Nível Mínimo:** Nível **30** para entrar e participar da Mini Raid.
+- **Horário da Batalha:** De **Segunda a Sexta-feira**, sempre às **20:00 (horário de Brasília)**.
+- **Aviso Antecipado (17:00):** O cronômetro dentro do jogo (*ingame*) e o alerta com o mapa exato no canal `#raides` do Discord oficial aparecem **3 horas antes**, às **17:00 (Brasília)**.
+{% endhint %}
+
+{% hint style="warning" %}
+**Meta de Dano (*Cap* de Drop = 1 Milhão):**
+Atualmente, causar **1.000.000 (1 milhão) de dano** já atinge o teto (*cap*) necessário para garantir os materiais de refino. **Não é obrigatório derrotar o chefe** — apenas comparecer e atingir a meta de dano já garante seus prêmios!
+{% endhint %}
 
 ---
 
@@ -41,4 +47,9 @@ No Mundo Digital, as tipagens funcionam em ciclo de vantagem (**Dados > Vacina >
 
 ## Para que Servem os Drops das Mini Raids?
 
-Cada Mini Raid entrega materiais específicos da região onde acontece, além da chance de obter **Fragmentos de Núcleo** e **Núcleos Digitais**. Esses itens são usados para evoluir seus equipamentos até o `+10` — mas **leia antes o alerta de escolha irreversível** em nosso guia do [Sistema de Refino (+1 ao +10)](../equipamentos/sistema-de-refino.md) para não desperdiçar o potencial máximo da sua peça!
+Cada Mini Raid entrega materiais específicos da região onde acontece, além da chance de obter **Fragmentos de Núcleo** e **Núcleos Digitais**.
+
+{% hint style="danger" %}
+**Cuidado antes de usar seus Núcleos:**
+Antes de aplicar qualquer núcleo recebido na Mini Raid, leia o alerta de escolha irreversível em [Sistema de Refino (+1 ao +10)](../equipamentos/sistema-de-refino.md) — usar sequer 1 *Fragmento de Núcleo* impede que a peça alcance o bônus máximo de `+5,0%`!
+{% endhint %}

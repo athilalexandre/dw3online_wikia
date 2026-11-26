@@ -4,9 +4,16 @@ Esta página apresenta a **Lista Global de Desempenho** das principais evoluçõ
 
 ![Lista Global de Digimon (P2W + F2P)](../assets/lista-global-digimon.jpg)
 
-> **Condições e Pré-requisitos da Avaliação:**
-> - Todos os atributos foram medidos no **Nível 70**, **sem equipamentos ou bônus de Tamer** (status base puros do Digimon).
-> - **Fórmula da Pontuação Geral (v2.1):** Ataque (`30%`) + PV (`25%`) + Defesa (`15%`) + DS (`15%`) + Crítico (`7,5%`) + Intervalo (`7,5%`).
+{% hint style="info" %}
+**Condições e Pré-requisitos da Avaliação:**
+- Todos os atributos foram medidos no **Nível 70**, **sem equipamentos ou bônus de Tamer** (status base puros do Digimon).
+- **Fórmula da Pontuação Geral (v2.1):** Ataque (`30%`) + PV (`25%`) + Defesa (`15%`) + DS (`15%`) + Crítico (`7,5%`) + Intervalo (`7,5%`).
+{% endhint %}
+
+{% hint style="warning" %}
+**Como ler a coluna "Intervalo":**
+Diferente dos demais status, no **Intervalo de Ataque um valor MENOR é melhor** (`1.700` ataca muito mais rápido que `3.000`). A coluna `ATQ/INT` serve apenas como referência proporcional de dano por tempo.
+{% endhint %}
 
 ---
 
@@ -20,20 +27,20 @@ Se você está começando agora no servidor, confira o significado de cada sigla
 | **P2W** *(Pay to Win)* | **Evolução Premium** — evolução especial obtida por meio de recursos premium/pagos da loja. |
 | **PV** | **Pontos de Vida** (*HP*) — quantidade de dano que o Digimon aguenta antes de ser derrotado. |
 | **DS** | **Energia Digital** (*MP/Mana*) — pontos gastos para usar técnicas e habilidades especiais em batalha. |
-| **Intervalo (`↓ melhor`)** | Tempo de espera entre um ataque e outro. **Quanto menor o número, mais rápido o Digimon ataca** (ex.: `1.700` é muito mais veloz que `3.000`). |
+| **Intervalo (`↓ melhor`)** | Tempo de espera entre um ataque e outro. **Quanto menor o número, mais rápido o Digimon ataca**. |
 | **ATQ/INT (Ref.)** | Valor apenas de referência que divide o Ataque pelo Intervalo, indicando eficiência bruta de dano por tempo. |
 
 ---
 
 ## Destaques por Categoria
 
-- **Top 3 Geral (Evoluções Premium / P2W):** **Gallantmon** (`96.82` — líder absoluto em PV, DS, Ataque e Defesa), **DarkKnightmon** (`84.62`) e **Gankoomon** (`79.12`).
+- **Top 3 Geral (Evoluções Premium / P2W):** **Gallantmon** (`96,82` — líder absoluto em PV, DS, Ataque e Defesa), **DarkKnightmon** (`84,62`) e **Gankoomon** (`79,12`).
 - **Top 5 Evoluções Gratuitas (F2P):**
-  1. **Sakuyamon** *(Renamon)* — `73.52` pts *(1º lugar geral em Taxa Crítica com `18.89%`!)*
-  2. **Dynasmon** *(Tsukaimon)* — `68.11` pts *(ótimo equilíbrio entre PV alto, crítico e velocidade)*
-  3. **Demon** *(Tsukaimon)* — `60.93` pts
-  4. **Ulforce V-Dramon** *(Veemon)* — `58.44` pts *(2º maior Crítico do jogo com `18.15%`)*
-  5. **MarineAngemon** *(Patamon)* — `58.08` pts *(o Digimon mais rápido da lista, com intervalo de `1,700`!)*
+  1. **Sakuyamon** *(Renamon)* — `73,52` pts *(1º lugar geral em Taxa Crítica com `18,89%`!)*
+  2. **Dynasmon** *(Tsukaimon)* — `68,11` pts *(ótimo equilíbrio entre PV alto, crítico e velocidade)*
+  3. **Demon** *(Tsukaimon)* — `60,93` pts
+  4. **Ulforce V-Dramon** *(Veemon)* — `58,44` pts *(2º maior Crítico do jogo com `18,15%`)*
+  5. **MarineAngemon** *(Patamon)* — `58,08` pts *(o Digimon mais rápido da lista, com intervalo de `1.700`!)*
 
 ---
 

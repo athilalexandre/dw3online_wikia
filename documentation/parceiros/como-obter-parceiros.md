@@ -9,7 +9,10 @@ O método para obtê-los muda dependendo do seu progresso na história principal
 | **Antes de Zerar** *(até a missão 35/36)* | Espalhados pelo mapa de **Asuka** | **Pesquisadores DRI** + Chefes Nv. 45 na superfície |
 | **Pós-Jogo / End Game** *(após 36/36 — derrotar o verdadeiro líder de Byakko)* | **Circuito** *(labirinto subterrâneo acessado com Digmon)* | Diretamente com os **Digimon Chefes** no subsolo |
 
-> **Importante:** Assim que você zera a campanha principal (**36/36 missões**), todos os pesquisadores DRI desaparecem da superfície de Asuka e os parceiros que você ainda não pegou passam a ficar exclusivamente no **Circuito**. Cada chefe só aparece para quem **ainda não possui** aquele parceiro.
+{% hint style="warning" %}
+**Mudança Automática ao Zerar (36/36 Missões):**
+Assim que você conclui a campanha principal, **todos os pesquisadores DRI desaparecem da superfície de Asuka** e os parceiros restantes passam a ficar exclusivamente dentro do **Circuito**. Cada chefe só aparece para quem **ainda não possui** aquele parceiro.
+{% endhint %}
 
 ---
 
@@ -17,10 +20,16 @@ O método para obtê-los muda dependendo do seu progresso na história principal
 
 Enquanto você ainda estiver fazendo a história principal, os parceiros são obtidos cumprindo missões para os agentes da equipe de pesquisa **DRI**.
 
-> **Pré-requisitos (Antes de Zerar):**
-> - **Nível da Equipe Ativa:** Os **3 Digimon da sua equipe atual** precisam estar no **Nível 15 ou superior** (somando pelo menos 45 níveis na mão; Digimon guardados no banco do laboratório **não contam**). Antes disso, o pesquisador dirá apenas que está ocupado.
-> - **Progresso na História (*Main Quest*):** Alguns agentes DRI só passam a aparecer no mapa conforme você avança na história principal (por exemplo, o *DRI Bob* do Veemon aparece próximo à chegada na *Torre Miragem*).
-> - **Preparo de Combate:** Os chefes invocados pelas missões DRI estão no **Nível 45**! Leve itens de cura e uma equipe bem treinada.
+{% hint style="info" %}
+**Pré-requisitos (Antes de Zerar):**
+- **Nível da Equipe Ativa:** Os **3 Digimon da sua equipe atual** precisam estar no **Nível 15 ou superior** (somando pelo menos 45 níveis na mão; Digimon guardados no banco do laboratório **não contam**). Antes disso, o pesquisador dirá apenas que está ocupado.
+- **Progresso na História (*Main Quest*):** Alguns agentes DRI só passam a aparecer no mapa conforme você avança na história principal (por exemplo, o *DRI Bob* do Veemon aparece próximo à chegada na *Torre Miragem*).
+{% endhint %}
+
+{% hint style="danger" %}
+**Cuidado — Chefes no Nível 45!**
+Embora você possa pegar a missão com Digimon no nível 15, os chefes invocados pelos pesquisadores DRI estão todos no **Nível 45**! Prepare itens de cura e evolua sua equipe antes de iniciar a luta.
+{% endhint %}
 
 ### Passo a Passo (Agentes DRI)
 
@@ -48,10 +57,12 @@ Enquanto você ainda estiver fazendo a história principal, os parceiros são ob
 
 Depois de concluir a história principal (**36/36 missões**, ao derrotar o verdadeiro líder da Cidade Byakko), não é mais necessário procurar agentes DRI: os **8 Digimon Chefes** ficam esperando diretamente dentro do **Circuito** (o labirinto subterrâneo).
 
-> **Pré-requisitos (Pós-Jogo):**
-> - Ter concluído a missão principal (**36/36**).
-> - Ter o **Digmon** liberado para escavar e entrar no **Circuito** embaixo da terra.
-> - **Não possuir** ainda o parceiro correspondente (chefes de parceiros que você já tem não aparecem).
+{% hint style="info" %}
+**Pré-requisitos (Pós-Jogo):**
+- Ter concluído a missão principal (**36/36**).
+- Ter o **Digmon** liberado para escavar e entrar no **Circuito** embaixo da terra.
+- **Não possuir** ainda o parceiro correspondente (chefes de parceiros que você já tem não aparecem).
+{% endhint %}
 
 ### Passo a Passo no Circuito
 

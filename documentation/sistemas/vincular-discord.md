@@ -2,10 +2,11 @@
 
 Você pode conectar sua conta do **Digimon World 3 Online (DW3 Online)** ao servidor oficial do Discord para sincronizar automaticamente seus cargos e conquistas dentro da comunidade.
 
-> **Pré-requisitos:**
-> - Possuir uma conta criada no **DW3 Online** e um personagem ativo no jogo.
-> - Estar no servidor oficial do Discord do **DW3 Online**.
-> - Concluir o processo em até **10 minutos** após gerar o código (após esse prazo, o código expira por segurança e basta gerar um novo).
+{% hint style="info" %}
+**Pré-requisitos:**
+- Possuir uma conta criada no **DW3 Online** e um personagem ativo no jogo.
+- Estar no servidor oficial do Discord do **DW3 Online**.
+{% endhint %}
 
 ---
 
@@ -14,12 +15,15 @@ Você pode conectar sua conta do **Digimon World 3 Online (DW3 Online)** ao serv
 Siga o passo a passo abaixo para conectar seu perfil:
 
 | Etapa | Onde Fazer | Ação Necessária |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | **1** | **Discord Oficial** | Digite o comando `/vincular` em qualquer canal de texto. O robô (*bot*) responderá com um **código exclusivo de 6 caracteres** (visível apenas para você). |
 | **2** | **Dentro do Jogo** | Abra o DW3 Online e digite no chat: `/discord CÓDIGO` *(exemplo: `/discord AB12CD`)*. |
 | **3** | **Sincronização** | Pronto! Aguarde até **2 minutos** para que seus cargos apareçam automaticamente no seu perfil do Discord. |
 
-> **Dica:** Caso o tempo de 10 minutos acabe antes de você digitar o comando no jogo, não há problema — basta usar `/vincular` novamente no Discord para receber um código novo.
+{% hint style="warning" %}
+**Prazo de Validade (10 Minutos):**
+O código gerado pelo comando `/vincular` vale por **10 minutos**. Caso esse tempo acabe antes de você enviar o comando no chat do jogo, basta digitar `/vincular` novamente no Discord para gerar um novo código.
+{% endhint %}
 
 ---
 

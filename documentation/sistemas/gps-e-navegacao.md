@@ -2,9 +2,16 @@
 
 Dominar as ferramentas de navegação do **DW3 Online** economiza horas de caminhada pelo Mundo Digital — especialmente em labirintos subterrâneos como o **Circuito** e desertos extensos.
 
-> **Pré-requisitos de Navegação:**
-> - O sistema de **GPS** funciona na superfície de Asuka e dentro do **Circuito Subterrâneo**, mas **não funciona** nos túneis subterrâneos de **Amaterasu** (usados para criar as [Armas Épicas](../equipamentos/armas-epicas.md)).
-> - Para entrar no **Circuito** (labirinto embaixo da terra), é necessário ter desbloqueado a perfuratriz do **Digmon** durante a campanha principal.
+{% hint style="info" %}
+**Pré-requisitos de Navegação:**
+- O sistema de **GPS** funciona na superfície de Asuka e dentro do **Circuito Subterrâneo**.
+- Para entrar no **Circuito** (labirinto embaixo da terra), é necessário ter desbloqueado a perfuratriz do **Digmon** durante a campanha principal.
+{% endhint %}
+
+{% hint style="warning" %}
+**Onde o GPS NÃO Funciona:**
+Os túneis subterrâneos e áreas submarinas do servidor **Amaterasu** — utilizados para forjar as [Armas Épicas](../equipamentos/armas-epicas.md) — **não possuem suporte a GPS**, exigindo navegação manual sala por sala.
+{% endhint %}
 
 ---
 

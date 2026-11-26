@@ -2,13 +2,18 @@
 
 As **Armas Épicas** (*Armas Lendárias*) são forjadas por meio de uma cadeia de trocas com Digimon específicos escondidos no subsolo e no fundo do mar do servidor **Amaterasu**.
 
-> **Pré-requisitos e Regras Obrigatórias:**
-> - **Servidor Amaterasu (Sem GPS):** Todas as rotas utilizam entradas de **Amaterasu**, onde o sistema de GPS **não funciona**. Siga exatamente as direções sala por sala abaixo.
-> - **Arma na Mochila:** A arma da etapa anterior **precisa estar na sua mochila (inventário)** e desequipada — se estiver guardada no baú/banco, a troca não aparecerá.
-> - **Apenas Troca:** Os NPCs desta missão **não batalham**, apenas entregam a evolução da arma mediante os itens corretos.
-> - **Ordem de Criação:**
->   - **Antes de Zerar a História:** Deve seguir obrigatoriamente a ordem **1º Invencível → 2º Eternamente → 3º Super Nova → 4º Punição → 5º Muramasa**, concluindo o passo final no **MetalEtemon** em *Kulon Weapons*.
->   - **No Pós-Jogo (após 36/36 missões):** A ordem é **totalmente livre**.
+{% hint style="warning" %}
+**Regras Obrigatórias de Amaterasu:**
+- **Servidor Amaterasu (Sem GPS):** Todas as rotas utilizam entradas de **Amaterasu**, onde o sistema de GPS **não funciona**. Siga exatamente as direções sala por sala abaixo.
+- **Arma na Mochila:** A arma da etapa anterior **precisa estar na sua mochila (inventário)** e desequipada — se estiver guardada no baú/banco, a troca não aparecerá.
+- **Apenas Troca:** Os NPCs desta missão **não batalham**, apenas entregam a evolução da arma mediante os itens corretos.
+{% endhint %}
+
+{% hint style="danger" %}
+**Atenção à Ordem de Criação (Antes vs. Depois de Zerar):**
+- **Antes de Zerar a História:** Você deve seguir **obrigatoriamente** a sequência **1º Invencível → 2º Eternamente → 3º Super Nova → 4º Punição → 5º Muramasa**, concluindo o passo final no **MetalEtemon** em *Kulon Weapons*.
+- **No Pós-Jogo (após 36/36 missões):** A ordem passa a ser **totalmente livre**.
+{% endhint %}
 
 ---
 

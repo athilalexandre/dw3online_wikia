@@ -2,9 +2,16 @@
 
 Os **Chips Farmáveis** são consumíveis permanentes usados para fortalecer diretamente os status base dos seus Digimon parceiros. No **DW3 Online**, o funcionamento dos Chips foi modernizado para eliminar injustiças de sorte (*RNG*) presentes no jogo clássico de PlayStation 1.
 
-> **Pré-requisitos e Dicas de Uso:**
-> - **Sem restrição de nível:** O nível atual do Digimon **não influencia** no ganho dos Chips — você pode aplicá-los tanto no nível 1 quanto no nível 100 com o mesmo resultado final.
-> - **Onde farmar (*coletar*):** Abra a **Digidex** dentro do jogo para verificar quais Digimon selvagens derrubam (*dropam*) cada tipo específico de Chip.
+{% hint style="info" %}
+**Pré-requisitos e Dicas de Uso:**
+- **Sem restrição de nível:** O nível atual do Digimon **não influencia** no ganho dos Chips — você pode aplicá-los tanto no nível 1 quanto no nível 100 com o mesmo resultado final.
+- **Onde farmar (*coletar*):** Abra a **Digidex** dentro do jogo para verificar quais Digimon selvagens derrubam (*dropam*) cada tipo específico de Chip.
+{% endhint %}
+
+{% hint style="warning" %}
+**Limite Individual por Atributo (Não é 20 no total!):**
+Cada Digimon aceita até **20 Chips de CADA atributo** — totalizando até **100 Chips** por Digimon quando somados os 5 tipos (`HP`, `DS`, `Power`, `Armor` e `Speed`), sempre com ganho fixo e sem risco de valores baixos aleatórios.
+{% endhint %}
 
 ---
 

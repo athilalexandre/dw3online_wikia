@@ -2,8 +2,10 @@
 
 O **El Dorado** é um clube exclusivo localizado na **Cidade de Asuka**. Liberar sua credencial permanente evita bloqueios futuros quando você estiver treinando novos parceiros de nível baixo.
 
-> **Pré-requisito de Primeira Entrada:**
-> - Os **3 Digimon da sua equipe ativa** precisam estar no **Nível 30 ou superior**. Caso qualquer um dos três esteja abaixo do nível 30 (ou haja espaço vazio), o segurança na porta impedirá sua passagem.
+{% hint style="warning" %}
+**Pré-requisito de Primeira Entrada:**
+Os **3 Digimon da sua equipe ativa** precisam estar no **Nível 30 ou superior**. Caso qualquer um dos três esteja abaixo do nível 30 (ou haja espaço vazio na equipe), o segurança na porta impedirá sua passagem.
+{% endhint %}
 
 ---
 
@@ -19,7 +21,8 @@ O **El Dorado** é um clube exclusivo localizado na **Cidade de Asuka**. Liberar
 
 ## Vantagem da ID El Dorado
 
-Depois de conquistar a **ID El Dorado** e falar com o Rapper Mike:
-
-- O segurança da porta **nunca mais barra você**, mesmo que mais tarde você troque sua equipe no Laboratório e passe por lá carregando Digimon de nível 1!
-- **Dica extra para iniciantes:** Bem **ao lado da entrada do El Dorado** (do lado de fora, na Cidade de Asuka) é onde você obtém a **Mochila de Cartas**, item obrigatório para pegar a *Vara de Pescar* usada no [Guia de Level Up](guia-de-up.md).
+{% hint style="info" %}
+**Passe Livre Vitalício & Mochila de Cartas:**
+- Depois de conquistar a **ID El Dorado** e falar com o Rapper Mike, o segurança da porta **nunca mais barra você**, mesmo que volte depois com Digimon de nível 1 na equipe!
+- **Dica extra:** Bem **ao lado da entrada do El Dorado** (do lado de fora, na Cidade de Asuka) fica a **Mochila de Cartas**, item obrigatório para liberar a *Vara de Pescar* usada no [Guia de Level Up](guia-de-up.md).
+{% endhint %}
